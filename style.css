@@ -1,0 +1,174 @@
+/* ===== Catppuccin Mocha Palette ===== */
+:root {
+    --bg: #1e1e2e;
+    --surface0: #313244;
+    --surface1: #45475a;
+    --text: #cdd6f4;
+    --subtext: #a6adc8;
+    --rosewater: #f5e0dc;
+    --flamingo: #f2cdcd;
+    --pink: #f5c2e7;
+    --mauve: #cba6f7;
+    --red: #f38ba8;
+    --maroon: #eba0ac;
+    --peach: #fab387;
+    --yellow: #f9e2af;
+    --green: #a6e3a1;
+    --teal: #94e2d5;
+    --sky: #89dceb;
+    --sapphire: #74c7ec;
+    --blue: #89b4fa;
+    --lavender: #b4befe;
+  
+    --radius: 10px;
+    --maxw: 1100px;
+  }
+  
+  /* ===== Reset ===== */
+  * {
+    box-sizing: border-box;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    background-color: var(--bg);
+    font-family: "Segoe UI", Roboto, Inter, sans-serif;
+    color: var(--text);
+    line-height: 1.5;
+  }
+  
+  /* ===== Netflix-Style Header ===== */
+  header {
+    background-color: rgba(30, 30, 46, 0.95);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  
+  header h1 {
+    font-size: 1.5rem;
+    color: var(--red);
+    font-weight: 900;
+    margin: 0;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+  }
+  
+  nav li a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+  }
+  
+  nav li a:hover {
+    color: var(--red);
+  }
+  
+  /* ===== Main Content Wrapper ===== */
+  main {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 30px 5%;
+  }
+  
+  /* ===== Section Titles ===== */
+  section h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--red);
+    margin-bottom: 10px;
+  }
+  
+  /* ===== Card-Like Sections ===== */
+  section {
+    margin-bottom: 40px;
+  }
+  
+  section p {
+    color: var(--subtext);
+  }
+  
+  /* ===== Project List Netflix Style ===== */
+  .projects ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+  }
+  
+  .projects li {
+    background-color: var(--surface0);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    padding: 15px;
+  }
+  
+  .projects li:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  }
+  
+  .projects li a {
+    color: var(--blue);
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .projects li a:hover {
+    color: var(--lavender);
+  }
+  
+  .projects li p {
+    font-size: 0.9rem;
+    margin-top: 8px;
+  }
+  
+  /* ===== Contact Section ===== */
+  .contact ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .contact li a {
+    background-color: var(--surface0);
+    padding: 10px 14px;
+    border-radius: var(--radius);
+    color: var(--text);
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  
+  .contact li a:hover {
+    background-color: var(--surface1);
+    transform: translateY(-2px);
+  }
+  
+  /* ===== Responsive ===== */
+  @media (max-width: 600px) {
+    nav ul {
+      flex-direction: column;
+      gap: 10px;
+    }
+    .projects ul {
+      grid-template-columns: 1fr;
+    }
+  }
