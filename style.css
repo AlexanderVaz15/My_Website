@@ -1,176 +1,176 @@
-/* ===== Catppuccin Mocha Palette ===== */
+/* ===== YouTube Dark Mode Palette ===== */
 :root {
-  --bg: #181825;
-  --surface0: #232136;
-  --surface1: #2a273f;
-  --text: #e0e0e6;
-  --subtext: #a1a1b5;
-  --accent: #a78bfa;
-  --accent-hover: #7c3aed;
-  --border: #39375b;
+    --bg: #181818;
+    --surface0: #212121;
+    --surface1: #282828;
+    --text: #e0e0e6; /* main text - light gray */
+    --subtext: #bdbdbd; /* subtext - lighter gray */
+    --accent: #f5f5f5; /* headings, links - very light gray */
+    --accent-hover: #cccccc; /* hover - medium light gray */
+    --border: #373737;
     --radius: 10px;
     --maxw: 1100px;
-  }
-  #MyFace {
-  border: var(--accent) solid 2px;
+}
+
+#MyFace {
+    border: var(--accent) solid 2px;
     display: block;
     margin-left: auto;
     margin-right: auto;
-  }
-  #Container {
-  background-color: var(--surface1);
+}
+
+#Container {
+    background-color: var(--surface1);
     padding-bottom: 30px;
     margin: 0 200px 0 200px;
-  }
-  /* ===== Reset ===== */
-  * {
+}
+
+/* ===== Reset ===== */
+* {
     box-sizing: border-box;
-  }
-  html, body {
+}
+
+html, body {
     margin: 0;
     padding: 0;
-  }
-  body {
-  background-color: var(--bg);
-  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
-  color: var(--text);
-  line-height: 1.5;
-  }
-  
-  /* ===== Netflix-Style Header ===== */
-  header {
-    /*background-color: rgba(30, 30, 46, 0.95);*/
+}
+
+body {
+    background-color: var(--bg);
+    font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.5;
+}
+
+/* ===== Netflix-Style Header ===== */
+header {
     padding: 15px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /*position: sticky;*/
     top: 0;
     z-index: 10;
-  }
-  
-  header h1 {
-  font-size: 1.5rem;
+}
+
+header h1 {
+    font-size: 1.5rem;
     color: var(--accent);
-  font-weight: 700;
-  margin: 0;
-  }
-  
-  nav ul {
+    font-weight: 700;
+    margin: 0;
+}
+
+nav ul {
     display: flex;
     list-style: none;
     margin: 0;
     padding: 0;
     gap: 20px;
-  }
-  
-  nav li a {
-  color: var(--accent);
-  text-decoration: none;
-  font-weight: 500;
-  transition: color 0.2s ease;
-  }
-  
-  nav li a:hover {
-  color: var(--accent-hover);
-  }
-  
-  /* ===== Main Content Wrapper ===== */
-  main {
+}
+
+nav li a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav li a:hover {
+    color: var(--accent-hover);
+}
+
+/* ===== Main Content Wrapper ===== */
+main {
     max-width: var(--maxw);
     margin: 0 auto;
     padding: 30px 5%;
-  }
-  
-  /* ===== Section Titles ===== */
-  section h2 {
-  font-size: 1.4rem;
-  font-weight: 600;
+}
+
+/* ===== Section Titles ===== */
+section h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
     color: var(--accent);
-  margin-bottom: 10px;
-  }
-  
-  /* ===== Card-Like Sections ===== */
-  section {
+    margin-bottom: 10px;
+}
+
+/* ===== Card-Like Sections ===== */
+section {
     margin-bottom: 40px;
     color: var(--text);
-  }
-  
-  section p {
-  color: var(--subtext);
-  }
-  
-  /* ===== Project List Netflix Style ===== */
-  .projects ul {
+}
+
+section p {
+    color: var(--subtext);
+}
+
+/* ===== Project List Netflix Style ===== */
+.projects ul {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
     gap: 20px;
     list-style: none;
     padding: 0;
-  }
-  .projects li {
+}
+
+.projects li {
+    background-color: var(--surface0);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    border: 1px solid var(--border);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    padding: 15px;
     color: var(--text);
-  }
-  
-  .projects li {
-  background-color: var(--surface0);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
-  border: 1px solid var(--border);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  padding: 15px;
-  }
-  
-  .projects li:hover {
-  transform: scale(1.02);
-  box-shadow: 0 4px 16px rgba(124,58,237,0.18);
-  }
-  
-  .projects li a {
-  color: var(--accent);
-  font-weight: 500;
-  text-decoration: none;
-  }
-  
-  .projects li a:hover {
-  color: var(--accent-hover);
-  }
-  
-  .projects li p {
+}
+
+.projects li:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 16px rgba(221,221,221,0.18);
+}
+
+.projects li a {
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.projects li a:hover {
+    color: var(--accent-hover);
+}
+
+.projects li p {
     font-size: 0.9rem;
     margin-top: 8px;
-  }
-  
-  /* ===== Contact Section ===== */
-  .contact ul {
+}
+
+/* ===== Contact Section ===== */
+.contact ul {
     list-style: none;
     padding: 0;
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
-  }
-  
-  .contact li a {
-  background-color: var(--surface0);
-  padding: 10px 14px;
-  border-radius: var(--radius);
-  color: var(--accent);
-  text-decoration: none;
-  border: 1px solid var(--accent);
-  transition: background 0.2s ease, transform 0.2s ease;
-  }
-  
-  .contact li a:hover {
-  background-color: var(--surface1);
-  color: var(--accent-hover);
-  transform: scale(1.05);
-  box-shadow: 0 4px 16px rgba(124,58,237,0.18);
-  }
-  
-  
-  /* ===== Responsive ===== */
-  @media (max-width: 600px) {
+}
+
+.contact li a {
+    background-color: var(--surface0);
+    padding: 10px 14px;
+    border-radius: var(--radius);
+    color: var(--text);
+    text-decoration: none;
+    border: 1px solid var(--border);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.contact li a:hover {
+    background-color: var(--surface1);
+    color: var(--accent);
+    transform: scale(1.05);
+    box-shadow: 0 4px 16px rgba(255,255,255,0.18);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
     nav ul {
       flex-direction: column;
       gap: 10px;
@@ -178,7 +178,7 @@
     .projects ul {
       grid-template-columns: 1fr;
     }
-      header h1, nav li a, section h2 {
-        color: var(--accent);
-      }
-  }
+    header h1, nav li a, section h2 {
+      color: var(--accent);
+    }
+}
